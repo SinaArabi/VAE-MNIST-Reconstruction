@@ -24,7 +24,7 @@ The project explores how different **latent space dimensions** affect reconstruc
 ---
 
 ## 📂 Repository Structure
-- `Vision_HW3_Q1.ipynb` – Jupyter Notebook with PyTorch implementation & experiments
+- `vae_mnist.ipynb` – Jupyter Notebook with PyTorch implementation & experiments
 - `code-report.pdf` – Report with explanations, figures, and latent space analysis
 - `assignment.png` – Original homework description (in Persian)
 - `images/latent_tsne.png` – t-SNE visualization of latent space
@@ -35,7 +35,7 @@ The project explores how different **latent space dimensions** affect reconstruc
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/VAE-MNIST-Reconstruction.git
+   git clone https://github.com/SinaArabi/VAE-MNIST-Reconstruction.git
    cd VAE-MNIST-Reconstruction
    ```
 2. Install dependencies:
@@ -44,7 +44,7 @@ The project explores how different **latent space dimensions** affect reconstruc
    ```
 3. Run the notebook:
    ```bash
-   jupyter notebook Vision_HW3_Q1.ipynb
+   jupyter notebook vae_mnist.ipynb
    ```
 
 ---
@@ -64,6 +64,3 @@ The project explores how different **latent space dimensions** affect reconstruc
 
 ---
 
-## 📖 References
-- Kingma, D.P. & Welling, M. (2013). *Auto-Encoding Variational Bayes*.
-- Course assignment instructions (see `assignment.png`).
